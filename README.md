@@ -2,9 +2,6 @@
 
 # 🛡️ Sigorta Endüstrisi İçgörüleri (Insurance Industry Insight)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-ff4b4b?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Data Science](https://img.shields.io/badge/Alan-Data_Science-orange?style=for-the-badge)
